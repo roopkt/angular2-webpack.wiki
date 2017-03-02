@@ -117,9 +117,22 @@ It will install webpack and it's dev dependencies.
 ## Configurations
 ### Type Definitions
 First we need typing.json file where we put all typings that we want to install.
-For that run below command.
-`./node_modules/.bin/typings init`
-Let's install typescript definitions for below libraries. 
+<br>
+For that run below command. <br>
+```cli
+./node_modules/.bin/typings init
+```
+<br>
+After runing above command you will see typing.json file is added to your project.
+```json
+{
+  "name": "sample",
+  "dependencies": {}
+}
+```
+<br>
+Now Let's install typescript definitions for below libraries. 
+
 * nodejs
 * jasmine
 * es6-promise
