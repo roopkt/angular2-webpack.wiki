@@ -71,4 +71,17 @@ Run below command
 ```json
 npm i -D webpack webpack-dev-server html-webpack-plugin raw-loader ts-loader tslint-loader
 ```
-
+It will install webpack and it's dev dependencies.
+```json
+"devDependencies": {
+    "html-webpack-plugin": "^2.28.0",
+    "raw-loader": "^0.5.1",
+    "ts-loader": "^2.0.1",
+    "tslint": "^4.5.1",
+    "tslint-loader": "^3.4.3",
+    "typescript": "^2.2.1",
+    "typings": "^2.1.0",
+    "webpack": "^2.2.1",
+    "webpack-dev-server": "^2.4.1"
+  }
+```
