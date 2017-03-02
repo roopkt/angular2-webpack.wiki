@@ -56,11 +56,16 @@ In this project we will learn how to create angular2 appilcation using webpack.
 * `npm i -D typescript tslint typings` 
 * -D is an alias for --save-dev.
 * After installing them u will see your node_module folder got updated with some new folders.
- Also package.json gets updated with devDependencies 
+ Also package.json gets updated with devDependencies (**"devDependencies"**: _these packages are only needed for development and testing_)
 ```json
 "devDependencies": {
     "tslint": "^4.5.1",
     "typescript": "^2.2.1",
     "typings": "^2.1.0"
   }```
+
+## Webpack Dependencies
+Install webpack and its other loaders and plugins needed for angular 2.
+Run below command 
+`npm i -D webpack webpack-dev-server html-webpack-plugin raw-loader ts-loader tslint-loader`
 
