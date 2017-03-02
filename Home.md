@@ -18,6 +18,20 @@
 * `i is an alias for install, -S is an alias for --save.` 
 * `i or install` they install the javascript files under node_module folder.
 * `-S or --save` command updates the package.json file also. 
+* after installation done you will see package.json updated like below
+```json
+ "dependencies": {
+    "@angular/common": "^2.4.9",
+    "@angular/compiler": "^2.4.9",
+    "@angular/core": "^2.4.9",
+    "@angular/platform-browser": "^2.4.9",
+    "@angular/platform-browser-dynamic": "^2.4.9",
+    "es6-shim": "^0.35.3",
+    "reflect-metadata": "^0.1.10",
+    "rxjs": "^5.0.0-beta.6",
+    "zone.js": "^0.7.7"
+  }
+```
 
 ## Install Typescript Dependencies
 * install typescript
