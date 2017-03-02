@@ -1,11 +1,11 @@
 #Welcome to the angular2-webpack wiki!
 
 ## LEARNING STEP BY STEP
-Hi I am learning angular 2 using nodejs and webpack using below website. 
-
+* Hi I am learning angular 2 using nodejs and webpack using below website. 
 "https://semaphoreci.com/community/tutorials/setting-up-angular-2-with-webpack"
-
-I will keep check-in my learning to this repository. Stay Tune !!
+* I will be using node js command lines if you need more info on CLI's then go to below website
+"https://docs.npmjs.com/all"
+* I will keep check-in my learning to this repository. Stay Tune !!
 
 ## Enabled NPM
 * Create an empty asp.net project run below command to enable node js.
@@ -20,4 +20,9 @@ I will keep check-in my learning to this repository. Stay Tune !!
 * `-S or --save` command updates the package.json file also. 
 
 ## Install Typescript Dependencies
-* 
+* install typescript
+* install type definitions 
+* install tslint
+* in order to install of above run below command
+`npm i -D typescript tslint typings`  -D is an alias for --save-dev.
+
