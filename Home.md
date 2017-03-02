@@ -24,5 +24,6 @@
 * install type definitions 
 * install tslint
 * in order to install of above run below command
-`npm i -D typescript tslint typings`  -D is an alias for --save-dev.
+* `npm i -D typescript tslint typings` 
+* -D is an alias for --save-dev.
 
