@@ -62,10 +62,13 @@ In this project we will learn how to create angular2 appilcation using webpack.
     "tslint": "^4.5.1",
     "typescript": "^2.2.1",
     "typings": "^2.1.0"
-  }```
+  }
+```
 
 ## Webpack Dependencies
 Install webpack and its other loaders and plugins needed for angular 2.
 Run below command 
-`npm i -D webpack webpack-dev-server html-webpack-plugin raw-loader ts-loader tslint-loader`
+```json
+npm i -D webpack webpack-dev-server html-webpack-plugin raw-loader ts-loader tslint-loader
+```
 
