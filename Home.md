@@ -1,5 +1,6 @@
 #Welcome to the angular2-webpack wiki!
 In this project we will learn how to create angular2 appilcation using webpack.
+
 ## LEARNING STEP BY STEP
 * Hi I am learning angular 2 using nodejs and webpack using below website. 
 "https://semaphoreci.com/community/tutorials/setting-up-angular-2-with-webpack"
@@ -11,6 +12,20 @@ In this project we will learn how to create angular2 appilcation using webpack.
 * Create an empty asp.net project run below command to enable node js.
 `npm init -f`  `-f is alias of force`
 * It will create package.json file in your project.
+```json
+{
+  "name": "sample",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+```
 
 ## Installing Angular2 Dependencies
 * Run below command to install node_module folder which will have all of below javascript files.
