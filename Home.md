@@ -27,3 +27,11 @@
 * `npm i -D typescript tslint typings` 
 * -D is an alias for --save-dev.
 * After installing them u will see your node_module folder got updated with some new folders.
+ Also package.json gets updated with devDependencies 
+```json
+"devDependencies": {
+    "tslint": "^4.5.1",
+    "typescript": "^2.2.1",
+    "typings": "^2.1.0"
+  }```
+
