@@ -6,3 +6,12 @@ Hi I am learning angular 2 using nodejs and webpack using below website.
 "https://semaphoreci.com/community/tutorials/setting-up-angular-2-with-webpack"
 
 I will keep check-in my learning to this repository. Stay Tune !!
+
+## Enabled NPM
+* Create an empty asp.net project run below command to enable node js.
+`npm init -f`
+* It will create package.json file in your project.
+
+## Installing Angular2 Dependencies
+* Run below command to install node_module folder which will have all of below javascript files.
+`npm i -S @angular/common @angular/compiler @angular/core @angular/platform-browser @angular/platform-browser-dynamic es6-shim reflect-metadata rxjs@5.0.0-beta.6 zone.js`
