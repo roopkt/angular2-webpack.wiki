@@ -26,4 +26,4 @@
 * in order to install of above run below command
 * `npm i -D typescript tslint typings` 
 * -D is an alias for --save-dev.
-
+* After installing them u will see your node_module folder got updated with some new folders.
