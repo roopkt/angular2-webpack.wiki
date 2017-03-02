@@ -1,5 +1,5 @@
 #Welcome to the angular2-webpack wiki!
-
+In this project we will learn how to create angular2 appilcation using webpack.
 ## LEARNING STEP BY STEP
 * Hi I am learning angular 2 using nodejs and webpack using below website. 
 "https://semaphoreci.com/community/tutorials/setting-up-angular-2-with-webpack"
