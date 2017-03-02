@@ -1,5 +1,5 @@
 #Welcome to the angular2-webpack wiki!
-In this project we will learn how to create angular2 appilcation using webpack.
+In this project we will learn step by step how to create angular2 appilcation using webpack, typescript, karma all in visual studio 2013.
 
 ## LEARNING STEP BY STEP
 * Hi I am learning angular 2 using nodejs and webpack using below website. 
