@@ -128,8 +128,12 @@ After runing above command you will see typing.json file is added to your projec
   "dependencies": {}
 }
 ```
-Now Let's install typescript definitions for below libraries. 
-* nodejs
-* jasmine
-* es6-promise
+* Now Let's install typescript definitions for below libraries.  We are using Typings to install type definitions. 
+    * nodejs
+    * jasmine
+    * es6-promise
+* Run below command for jasmine and node.
+* `./node_modules/.bin/typings install dt~jasmine env~node --save --global` 
+
+
 
