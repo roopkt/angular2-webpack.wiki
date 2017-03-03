@@ -209,3 +209,27 @@ Add **tslit.json** file in the root of project and add below json
     ]
 }
 ```
+## TypeScript Configuration
+The TypeScript compiler requires a configuration file, tsconfig.json lets add this file and paste below json
+
+```json
+{
+    "compilerOptions": {
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "noImplicitAny": true,
+        "suppressImplicitAnyIndexErrors": true,
+        "removeComments": false,
+        "sourceMap": true,
+        "target": "es5"
+    },
+    "exclude": [
+        "node_modules",
+        "typings/main",
+        "typings/main.d.ts"
+    ]
+}
+```
+
