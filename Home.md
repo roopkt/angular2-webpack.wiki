@@ -140,3 +140,14 @@ After runing above command you will see typing.json file is added to your projec
 
    `./node_modules/.bin/typings install es6-promise --save`
 
+* Then you will typings.json will be updated as below:
+```json
+{
+  "name": "sample",
+  "dependencies": {},
+  "globalDependencies": {
+    "jasmine": "registry:dt/jasmine#2.5.0+20170207112528",
+    "node": "registry:env/node#6.0.0+20170213133316"
+  }
+}
+```
