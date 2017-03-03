@@ -136,5 +136,7 @@ After runing above command you will see typing.json file is added to your projec
 
   `./node_modules/.bin/typings install dt~jasmine env~node --save --global` 
 
+* We'll run a second install command for the es6-promise shim.
 
+   `./node_modules/.bin/typings install es6-promise --save`
 
