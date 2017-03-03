@@ -133,7 +133,8 @@ After runing above command you will see typing.json file is added to your projec
     * jasmine
     * es6-promise
 * Run below command for jasmine and node.
-* `./node_modules/.bin/typings install dt~jasmine env~node --save --global` 
+
+  `./node_modules/.bin/typings install dt~jasmine env~node --save --global` 
 
 
 
