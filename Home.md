@@ -233,6 +233,6 @@ The TypeScript compiler requires a configuration file, tsconfig.json lets add th
 }
 ```
 ## Configuring Karma
-* Add karma.conf.js ( We describe which file and how it should be tested) 
-* Add karma.entry.js ( We will describe setup for angular2 and webpack )
 * Create a directory named karma in the root of your project.
+* Add karma.conf.js ( In this file We describe which file and how it should be tested) 
+* Add karma.entry.js (In this file  We will describe setup for angular2 and webpack )
