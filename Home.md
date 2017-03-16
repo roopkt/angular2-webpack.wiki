@@ -233,6 +233,39 @@ The TypeScript compiler requires a configuration file, tsconfig.json lets add th
 }
 ```
 ## Configuring Karma
-* Create a directory named karma in the root of your project.
+* Create a directory named karma in the root of your project. Copy the json as mentioned in project.
 * Add karma.conf.js ( In this file We describe which file and how it should be tested) 
 * Add karma.entry.js (In this file  We will describe setup for angular2 and webpack )
+##Configuring Webpack
+*In your project directory, create a sub-directory named webpack, which will house both of these files.
+*we will have just a webpack.dev.js and a webpack.test.js. The .dev configuration will be used when spinning up the Webpack development server so that we can see our application in the browser.
+###Setting up webpack.test.js
+*Create webpack.test.js inside webpack folder.
+*put below json as it is my github sourcecode.
+```json
+'use strict';
+
+const path = require('path');
+const webpack = require('webpack');
+
+module.exports = {
+    devtool: 'inline-source-map',
+    module: {
+        preLoaders: [
+            { exclude: /node_modules/, loader: 'tslint', test: /\.ts$/ }
+        ],
+        loaders: [
+            { loader: 'raw', test: /\.(css|html)$/ },
+            { exclude: /node_modules/, loader: 'ts', test: /\.ts$/ }
+        ]
+    },
+    resolve: {
+        extensions: ['', '.js', '.ts'],
+        modulesDirectories: ['node_modules'],
+        root: path.resolve('.', 'src')
+    },
+    tslint: {
+        emitErrors: true
+    }
+};
+```
