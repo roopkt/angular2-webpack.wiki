@@ -247,7 +247,7 @@ The TypeScript compiler requires a configuration file, tsconfig.json lets add th
 ```
 ## Configuring Karma
 * Create a directory named karma in the root of your project. Copy the json as mentioned in project.
-* Add karma.conf.js ( In this file We describe which file and how it should be tested) 
+* Add karma.conf.js ( In this file We describe which file and how it should be tested) copy below code and paste it.
 ```javascript
 'use strict';
 
@@ -277,7 +277,7 @@ module.exports =  function(config) {
     });
 };
 ```
-* Add karma.entry.js (In this file  We will describe setup for angular2 and webpack )
+* Add karma.entry.js (In this file  We will describe setup for angular2 and webpack ) copy below code and paste it.
 ```javascript
 
 require('es6-shim');
