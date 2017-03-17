@@ -57,14 +57,18 @@ npm i -S @angular/common @angular/compiler @angular/core @angular/platform-brows
 ```
 
 ## Install Typescript Dependencies
-* install typescript
-* install type definitions 
-* install tslint
-* in order to install of above run below command
-* `npm i -D typescript tslint typings` 
-* -D is an alias for --save-dev.
-* After installing them u will see your node_module folder got updated with some new folders.
- Also package.json gets updated with devDependencies (**"devDependencies"**: _these packages are only needed for development and testing_)
+* install below:
+  * **typescript**
+  * **type definitions **
+  * **tslint**
+
+  In order to install above 3 things run below command
+  ```json
+  npm i -D typescript tslint typings
+``` 
+  -D is an alias for --save-dev.
+* After installing them u will see your **node_module** folder got updated with some new folders.
+ Also **package.json** gets updated with **devDependencies **(**"devDependencies"**: _these packages are only needed for development and testing_)
 ```json
 "devDependencies": {
     "tslint": "^4.5.1",
