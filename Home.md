@@ -62,15 +62,14 @@ npm i -S @angular/common @angular/compiler @angular/core @angular/platform-brows
   * **typescript**
   * **tslint**
   * **type definitions**
-
   * In order to install above 3 things run below command
-  ```json
-  npm i -D typescript tslint typings
+```json
+npm i -D typescript tslint typings
 ``` 
-  * -D is an alias for --save-dev
+-D is an alias for --save-dev
 
- * After installing them u will see your **node_module** folder got updated with some new folders.
-  Also **package.json** gets updated with **devDependencies **(**"devDependencies"**: _these packages are only needed for   development and testing_)
+After installing them u will see your **node_module** folder got updated with some new folders.
+Also **package.json** gets updated with **devDependencies **(**"devDependencies"**: _these packages are only needed for   development and testing_)
 
 ```json
 "devDependencies": {
