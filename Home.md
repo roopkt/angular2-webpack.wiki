@@ -60,8 +60,8 @@ npm i -S @angular/common @angular/compiler @angular/core @angular/platform-brows
 ## Install Typescript Dependencies
 * install below:
   * **typescript**
-  * **type definitions**
   * **tslint**
+  * **type definitions**
 
   In order to install above 3 things run below command
   ```json
