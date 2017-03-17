@@ -12,5 +12,5 @@
     https://docs.npmjs.com/all
 * I will keep check-in my learning to this repository. Stay Tune !!
 
- * [Setup Page](Setup)
+ * [How to Setup project](Setup)
  * [Angular 2 Sample App](Sample-Angular2-App)
