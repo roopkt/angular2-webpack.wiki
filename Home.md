@@ -13,7 +13,10 @@ In this project we will learn step by step how to create angular2 appilcation us
 
 ## Enabled NPM
 * Create an empty asp.net project run below command to enable node js.
-`npm init -f`  `-f is alias of force`
+```json
+npm init -f
+```  
+-f is alias of force
 * It will create package.json file in your project.
 ```json
 {
@@ -32,7 +35,9 @@ In this project we will learn step by step how to create angular2 appilcation us
 
 ## Installing Angular2 Dependencies
 * Run below command to install node_module folder which will have all of below javascript files.
-`npm i -S @angular/common @angular/compiler @angular/core @angular/platform-browser @angular/platform-browser-dynamic es6-shim reflect-metadata rxjs@5.0.0-beta.6 zone.js`  
+```json
+npm i -S @angular/common @angular/compiler @angular/core @angular/platform-browser @angular/platform-browser-dynamic es6-shim reflect-metadata rxjs@5.0.0-beta.6 zone.js
+```  
 * `i is an alias for install, -S is an alias for --save.` 
 * `i or install` they install the javascript files under node_module folder.
 * `-S or --save` command updates the package.json file also. 
@@ -244,7 +249,7 @@ The TypeScript compiler requires a configuration file, tsconfig.json lets add th
 ### Setting up webpack.test.js
 * Create webpack.test.js inside webpack folder.
 * put below json as it is my github sourcecode.
-```json
+```javascript
 'use strict';
 
 const path = require('path');
@@ -272,7 +277,7 @@ module.exports = {
 };
 ```
 * create webpack.dev.js
-```json
+```javascript
 'use strict';
 
 const HtmlWebpack = require('html-webpack-plugin');
