@@ -12,5 +12,5 @@
     https://docs.npmjs.com/all
 * I will keep check-in my learning to this repository. Stay Tune !!
 
- * [setup](roopkt/angular2-webpack/setup) 
+ * [Setup Page](Setup)
  * Angular 2 Sample App
