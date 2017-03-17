@@ -13,4 +13,4 @@
 * I will keep check-in my learning to this repository. Stay Tune !!
 
  * [Setup Page](Setup)
- * Angular 2 Sample App
+ * [Angular 2 Sample App](Sample Angular 2 App)
