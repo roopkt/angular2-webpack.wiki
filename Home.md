@@ -242,7 +242,61 @@ The TypeScript compiler requires a configuration file, tsconfig.json lets add th
 ## Configuring Karma
 * Create a directory named karma in the root of your project. Copy the json as mentioned in project.
 * Add karma.conf.js ( In this file We describe which file and how it should be tested) 
+```javascript
+'use strict';
+
+module.exports =  function(config) {
+    config.set({
+        autoWatch: true,
+        browsers: ['Chrome', 'PhantomJS'],
+        files: [
+            '../node_modules/es6-shim/es6-shim.min.js',
+            'karma.entry.js'
+        ],
+        frameworks: ['jasmine'],
+        logLevel: config.LOG_INFO,
+        phantomJsLauncher: {
+            exitOnResourceError: true
+        },
+        port: 9876,
+        preprocessors: {
+            'karma.entry.js': ['webpack', 'sourcemap']
+        },
+        reporters: ['dots'],
+        singleRun: true,
+        webpack: require('../webpack/webpack.test.js'),
+        webpackServer: {
+            noInfo: true
+        }
+    });
+};
+```
 * Add karma.entry.js (In this file  We will describe setup for angular2 and webpack )
+```javascript
+
+require('es6-shim');
+require('reflect-metadata');
+require('zone.js/dist/zone');
+require('zone.js/dist/long-stack-trace-zone');
+require('zone.js/dist/async-test');
+require('zone.js/dist/fake-async-test');
+require('zone.js/dist/sync-test');
+require('zone.js/dist/proxy');
+require('zone.js/dist/jasmine-patch');
+
+const browserTesting = require('@angular/platform-browser-dynamic/testing');
+const coreTesting = require('@angular/core/testing');
+const context = require.context('../src/', true, /\.spec\.ts$/);
+
+Error.stackTraceLimit = Infinity;
+jasmine.DEFAULT_TIMEOUT_INTERVAL = 2000;
+
+coreTesting.TestBed.resetTestEnvironment();
+coreTesting.TestBed.initTestEnvironment(
+    browserTesting.BrowserDynamicTestingModule,
+    browserTesting.platformBrowserDynamicTesting()
+);
+```
 ## Configuring Webpack
 * In your project directory, create a sub-directory named webpack, which will house both of these files.
 * we will have just a webpack.dev.js and a webpack.test.js. The .dev configuration will be used when spinning up the Webpack development server so that we can see our application in the browser.
